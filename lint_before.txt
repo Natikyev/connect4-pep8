@@ -1,0 +1,70 @@
+$ flake8 --count --statistics connect4_original.py
+connect4_original.py:9:80: E501 line too long (100 > 79 characters)
+connect4_original.py:19:20: W291 trailing whitespace
+connect4_original.py:25:1: E303 too many blank lines (4)
+connect4_original.py:35:24: W291 trailing whitespace
+connect4_original.py:36:25: W291 trailing whitespace
+connect4_original.py:55:5: E303 too many blank lines (2)
+connect4_original.py:60:80: E501 line too long (84 > 79 characters)
+connect4_original.py:69:43: W291 trailing whitespace
+connect4_original.py:74:41: W291 trailing whitespace
+connect4_original.py:90:5: E303 too many blank lines (2)
+connect4_original.py:91:80: E501 line too long (85 > 79 characters)
+connect4_original.py:93:80: E501 line too long (86 > 79 characters)
+connect4_original.py:103:80: E501 line too long (83 > 79 characters)
+connect4_original.py:112:80: E501 line too long (82 > 79 characters)
+connect4_original.py:130:1: E303 too many blank lines (3)
+connect4_original.py:130:16: W291 trailing whitespace
+connect4_original.py:132:18: W291 trailing whitespace
+connect4_original.py:135:12: W291 trailing whitespace
+connect4_original.py:136:10: W291 trailing whitespace
+connect4_original.py:137:16: W291 trailing whitespace
+connect4_original.py:138:13: W291 trailing whitespace
+connect4_original.py:149:80: E501 line too long (80 > 79 characters)
+connect4_original.py:161:1: E303 too many blank lines (3)
+connect4_original.py:168:32: W291 trailing whitespace
+connect4_original.py:169:22: W291 trailing whitespace
+connect4_original.py:172:22: W291 trailing whitespace
+connect4_original.py:175:20: W291 trailing whitespace
+connect4_original.py:198:33: W291 trailing whitespace
+connect4_original.py:199:24: W291 trailing whitespace
+connect4_original.py:212:80: E501 line too long (82 > 79 characters)
+connect4_original.py:217:40: W291 trailing whitespace
+connect4_original.py:223:80: E501 line too long (81 > 79 characters)
+connect4_original.py:228:40: W291 trailing whitespace
+connect4_original.py:236:80: E501 line too long (83 > 79 characters)
+connect4_original.py:266:1: E303 too many blank lines (5)
+connect4_original.py:268:38: W291 trailing whitespace
+connect4_original.py:284:80: E501 line too long (103 > 79 characters)
+connect4_original.py:295:80: E501 line too long (101 > 79 characters)
+connect4_original.py:297:80: E501 line too long (85 > 79 characters)
+connect4_original.py:306:80: E501 line too long (100 > 79 characters)
+connect4_original.py:307:80: E501 line too long (93 > 79 characters)
+connect4_original.py:325:80: E501 line too long (82 > 79 characters)
+connect4_original.py:351:80: E501 line too long (87 > 79 characters)
+connect4_original.py:352:80: E501 line too long (84 > 79 characters)
+connect4_original.py:361:80: E501 line too long (106 > 79 characters)
+connect4_original.py:424:1: E303 too many blank lines (3)
+connect4_original.py:424:14: W291 trailing whitespace
+connect4_original.py:428:80: E501 line too long (80 > 79 characters)
+connect4_original.py:443:30: W291 trailing whitespace
+connect4_original.py:449:80: E501 line too long (91 > 79 characters)
+connect4_original.py:474:80: E501 line too long (87 > 79 characters)
+connect4_original.py:481:1: E303 too many blank lines (4)
+connect4_original.py:511:44: W291 trailing whitespace
+connect4_original.py:543:80: E501 line too long (91 > 79 characters)
+connect4_original.py:546:36: W291 trailing whitespace
+connect4_original.py:551:25: W291 trailing whitespace
+connect4_original.py:566:36: W291 trailing whitespace
+connect4_original.py:567:33: W291 trailing whitespace
+connect4_original.py:595:80: E501 line too long (84 > 79 characters)
+connect4_original.py:606:27: W291 trailing whitespace
+connect4_original.py:609:80: E501 line too long (94 > 79 characters)
+connect4_original.py:613:25: W291 trailing whitespace
+connect4_original.py:616:80: E501 line too long (115 > 79 characters)
+8     E303 too many blank lines (4)
+26    E501 line too long (100 > 79 characters)
+29    W291 trailing whitespace
+63
+
+Ümumi problem sayı: 63 (W291: 29, E501: 26, E303: 8)
