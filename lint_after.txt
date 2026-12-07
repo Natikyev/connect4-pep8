@@ -1,0 +1,4 @@
+$ flake8 --count --statistics connect4.py
+0
+
+Ümumi problem sayı: 0
